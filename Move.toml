@@ -1,0 +1,15 @@
+[package]
+name = "role_based_access"
+version = "1.0.0"
+authors = []
+
+[addresses]
+SendMessage="0xe5848b84de768609b4abe6a3d80d3db626394bb49d95472f1a35a13e6671b792"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
